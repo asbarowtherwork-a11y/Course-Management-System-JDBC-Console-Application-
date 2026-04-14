@@ -1,0 +1,7 @@
+spring.datasource.url = DB_URL
+spring.datasource.username = DB_USERNAME
+spring.datasource.password = DB_PASSWORD
+
+spring.sql.init.mode=always
+#spring.sql.init.schema-location=
+#spring.jpa.defer-datasource-initialization=true for using data.sql
